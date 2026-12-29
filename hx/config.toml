@@ -1,0 +1,6 @@
+theme = "carbon"
+
+[editor.auto-save]
+focus-lost=true
+after-delay.enable=true
+after-delay.timeout=100
